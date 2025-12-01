@@ -103,6 +103,6 @@ class DatabaseSeeder extends Seeder
 
         echo "Database seeded successfully!\n";
         echo "Created 5 categories and 6 books\n";
-        echo "User: admin@library.com | Password: password\n";
+        echo "User: Steve@gmail.com | Password: 12345\n";
     }
 }

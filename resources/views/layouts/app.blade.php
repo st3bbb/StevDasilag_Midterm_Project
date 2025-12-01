@@ -42,6 +42,9 @@
                             </svg>
                             Categories
                         </a>
+                    </nav>
+                    
+                    
                     </nav>->
                     <div class="absolute bottom-0 w-64 bg-gray-900 border-t border-gray-700">
                         <div class="px-6 py-4">
