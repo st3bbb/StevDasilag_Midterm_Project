@@ -8,6 +8,11 @@ use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\Str;
 use Illuminate\Validation\ValidationException;
+use Illuminate\Support\Facades\Hash;
+
+$hashed = Hash::make('12345');
+echo $hashed;
+
 
 class LoginRequest extends FormRequest
 {

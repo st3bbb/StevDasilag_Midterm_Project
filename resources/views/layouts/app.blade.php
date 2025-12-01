@@ -7,19 +7,18 @@
 
         <title>{{ config('app.name', 'Library System') }}</title>
         <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
-        <!-- Fonts -->
+    
         <link rel="preconnect" href="https://fonts.bunny.net">
         <link href="https://fonts.bunny.net/css?family=figtree:400,500,600&display=swap" rel="stylesheet" />
 
-        <!-- Scripts -->
         @vite(['resources/css/app.css', 'resources/js/app.js'])
     </head>
     <body class="font-sans antialiased">
         <div class="min-h-screen bg-gray-100">
             <div class="flex">
-                <!-- Sidebar -->
+              
                 <aside class="w-64 bg-gray-800 min-h-screen fixed left-0 top-0">
-                    <!-- Logo -->
+            
                     <div class="flex items-center justify-center h-16 bg-gray-900">
                         <div class="flex items-center">
                             <svg class="h-8 w-8 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -29,7 +28,6 @@
                         </div>
                     </div>
 
-                    <!-- Navigation Links -->
                     <nav class="mt-6">
                         <a href="{{ route('dashboard') }}" class="flex items-center px-6 py-3 text-gray-300 hover:bg-gray-700 hover:text-white {{ request()->routeIs('dashboard') ? 'bg-gray-900 text-white border-l-4 border-blue-500' : '' }}">
                             <svg class="h-5 w-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -44,9 +42,7 @@
                             </svg>
                             Categories
                         </a>
-                    </nav>
-
-                    <!-- User Profile Section -->
+                    </nav>->
                     <div class="absolute bottom-0 w-64 bg-gray-900 border-t border-gray-700">
                         <div class="px-6 py-4">
                             <div class="flex items-center">
@@ -75,9 +71,8 @@
                     </div>
                 </aside>
 
-                <!-- Main Content -->
                 <div class="ml-64 flex-1">
-                    <!-- Page Heading -->
+                  
                     @if (isset($header))
                         <header class="bg-white shadow">
                             <div class="max-w-7xl mx-auto py-6 px-4 sm:px-6 lg:px-8">
@@ -86,7 +81,7 @@
                         </header>
                     @endif
 
-                    <!-- Page Content -->
+                
                     <main>
                         {{ $slot }}
                     </main>
